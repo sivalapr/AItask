@@ -4,7 +4,7 @@ An AI-driven solution for automating the classification and prioritization of cu
 
 ## Features
 
-- **Automated Classification**: Uses Google Gemini API to classify support messages into categories
+- **Automated Classification**: Uses openai API to classify support messages into categories
 - **Priority Assignment**: Assigns priority levels based on message urgency and impact
 - **Batch Processing**: Process multiple messages efficiently
 - **Error Handling**: Robust error handling for API failures and invalid inputs
@@ -41,7 +41,7 @@ An AI-driven solution for automating the classification and prioritization of cu
 │  SupportTicketClassifier     │
 │  ┌──────────────────────────┐│
 │  │ Message Validation       ││
-│  │ Gemini API Integration   ││
+│  │ Openai API Integration   ││
 │  │ JSON Response Parsing    ││
 │  │ Classification Validation││
 │  └──────────────────────────┘│
@@ -49,7 +49,7 @@ An AI-driven solution for automating the classification and prioritization of cu
            │
            ▼
 ┌──────────────────────────────┐
-│   Google Gemini API          │
+│   OPEN AI API          │
 │   (gemini-2.5-flash default) │
 └──────────┬───────────────────┘
            │
@@ -85,7 +85,7 @@ An AI-driven solution for automating the classification and prioritization of cu
 ### Prerequisites
 
 - Python 3.7 or higher
-- Google Gemini API key ([Get one here](https://aistudio.google.com/apikey))
+- OPEN AI API
 
 ### Installation Steps
 
@@ -115,7 +115,7 @@ An AI-driven solution for automating the classification and prioritization of cu
 
    Alternatively, set the environment variable:
    ```bash
-   export GEMINI_API_KEY='your-api-key-here'
+   export OPENAPI_KEY='your-api-key-here'
    ```
 
 ## Usage
